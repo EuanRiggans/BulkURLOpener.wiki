@@ -29,3 +29,43 @@ You can choose what the app shows current tabs as: either all of the browsers op
 ## How to handle non-urls
 
 This setting allows you to tell the app how to handle non-urls (Something the app has identified as not being a valid url). You can either tell the app to open the string in a search window, ignore it or attempt to extract a url from the string.
+
+## Search Engine Selection
+
+If the 'How to handle non-urls' is set to 'Open in a search window', this setting determines which search engine is used.
+
+## Open tabs 'Active'
+
+When you open a list of urls, they will be set as the 'Active' tab, meaning that you will have the last tab in the list selected.
+
+## Auto Load Into Textbox
+
+When you select a list in the 'Your saved lists' dropdown, it will automatically be loaded into the urls text box, rather than clicking on the 'Load List' button.
+
+## Buttons Look
+
+Changes if the buttons that are used in the app are outline buttons or filled buttons. Changing this setting can help improve readability of buttons.
+
+## Import / Export Settings & Lists
+
+Allows you to import or export all of your data that is stored in the app.
+
+## Load list on browser start
+
+If a list is selected, when you launch your browser the selected list will be automatically opened.
+
+## Delay tab loading until tab is selected
+
+When tabs are opened, they will not be loaded until you select the tab. This can reduce load on the CPU as well as bandwidth.
+
+## Context menus
+
+Enables Bulk URL Opener context menus (Right click menu). Allowing you to open lists from the context menus rather than having to open the popup.
+
+## Open lists in reverse order
+
+Opens the lists in reverse order
+
+## Get debug info
+
+Outputs all of your settings. This is used if you file a bug report.
