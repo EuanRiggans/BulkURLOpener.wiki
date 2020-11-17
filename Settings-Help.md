@@ -66,6 +66,10 @@ Enables Bulk URL Opener context menus (Right click menu). Allowing you to open l
 
 Opens the lists in reverse order
 
+## Automatically remove duplicate urls
+
+When you open a list of urls, any duplicate urls will be removed. So for example if you have two "https://google.com" in your list, only one would be opened.
+
 ## Get debug info
 
 Outputs all of your settings. This is used if you file a bug report.
